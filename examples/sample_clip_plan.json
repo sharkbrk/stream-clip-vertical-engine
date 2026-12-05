@@ -1,0 +1,17 @@
+{
+  "title": "HIDDEN MISSION ALERT",
+  "startSec": 120,
+  "endSec": 166,
+  "peakReactionSec": 149,
+  "wideFallback": false,
+  "credit": "@streamer_demo",
+  "webcamBox": { "x": 1460, "y": 740, "w": 420, "h": 300 },
+  "hudCallouts": [
+    {
+      "label": "HUD ALERT — WANTED LEVEL",
+      "startSec": 134,
+      "endSec": 137.5,
+      "crop": { "x": 40, "y": 40, "w": 460, "h": 150 }
+    }
+  ]
+}
