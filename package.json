@@ -1,0 +1,26 @@
+{
+  "name": "stream-clip-vertical-engine",
+  "version": "1.0.0",
+  "description": "Automated 16:9-to-9:16 livestream clip engine with split-screen facecam/gameplay layout, HUD callout cards for off-crop game details, FFmpeg filter_complex generation, and xAI Grok API highlight detection.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "plan-clip": "node scripts/grok-clip-planner.mjs",
+    "build-ffmpeg": "node scripts/build-ffmpeg-cmd.mjs"
+  },
+  "keywords": [
+    "ffmpeg",
+    "livestream",
+    "vertical-video",
+    "shorts",
+    "gaming-clips",
+    "grok-bot",
+    "grok-api",
+    "xai"
+  ],
+  "author": "Samuel",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
